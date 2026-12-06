@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mediciones de brillo del cielo · Brigada de Cielos Oscuros de Río Hurtado</title>
+<meta name="description" content="Registro de mediciones de brillo del cielo con SQM: qué datos se anotan, cómo se mide y los resultados de la brigada en indicadores.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070a1c'/%3E%3Cpath d='M16 5l2.6 7.4L26 15l-7.4 2.6L16 25l-2.6-7.4L6 15l7.4-2.6z' fill='%23ffbf00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera__interior">
+    <a class="marca" href="../index.html">
+      <span class="marca__punto" aria-hidden="true"></span>
+      <span><strong>Brigada de Cielos Oscuros</strong><span>Río Hurtado</span></span>
+    </a>
+    <nav aria-label="Secciones del sitio">
+      <ul class="menu">
+        <li><a href="../index.html#comuna">La comuna</a></li>
+        <li><a href="../index.html#programa">Programa</a></li>
+        <li><a href="../index.html#clases">Clases</a></li>
+        <li><a href="index.html" aria-current="page">Mediciones</a></li>
+        <li><a href="../index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" style="padding-bottom:2.2rem">
+    <div class="contenedor">
+      <p class="kicker">Mediciones</p>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.8rem)">El brillo del cielo, medido y registrado</h1>
+      <p class="hero__bajada">Cada campaña de la brigada mide el brillo del cielo con un medidor SQM y deja el
+        registro completo: fecha, punto, condiciones, lecturas y responsable. Aquí se anotan las mediciones y
+        se ven los resultados del año. Los datos quedan guardados en este navegador y se pueden exportar.</p>
+      <div class="hero__acciones">
+        <a class="boton" href="#registro">Registrar una medición</a>
+        <a class="boton boton--fantasma" href="#resultados">Ver los resultados</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="protocolo">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <p class="kicker">Protocolo</p>
+        <h2>Qué se registra y por qué</h2>
+        <p>Una medición sin sus condiciones no sirve: el mismo cielo puede marcar 21,8 o 19,5 según la Luna,
+        las nubes o la temperatura del equipo. Estos son los datos que exige el protocolo y la razón de cada uno.</p>
+      </div>
+
+      <div class="tabla-marco">
+        <table>
+          <thead><tr><th>Dato</th><th>Qué se anota</th><th>Para qué sirve</th></tr></thead>
+          <tbody>
+            <tr><td>Fecha y hora</td><td>Día, hora de inicio y de término de la serie</td><td>Ubica la medición en la noche y en la serie del año</td></tr>
+            <tr><td>Punto</td><td>Nombre del lugar y coordenadas</td><td>Permite repetir la medición en el mismo sitio y comparar</td></tr>
+            <tr><td>Instrumento</td><td>Modelo (SQM-L), número de serie y temperatura del equipo</td><td>Dos medidores pueden diferir 0,1 mag; la serie debe ser del mismo equipo</td></tr>
+            <tr><td>Lecturas</td><td>Cuatro lecturas por orientación (N, E, S, O), apuntando al cenit</td><td>El promedio es el valor del punto; la dispersión dice si la noche fue estable</td></tr>
+            <tr><td>Luna</td><td>Porcentaje iluminado y altura sobre el horizonte</td><td>Con Luna no se puede comparar: sube el brillo del cielo de forma artificial</td></tr>
+            <tr><td>Crepúsculo</td><td>Si el Sol ya está 18° bajo el horizonte</td><td>Antes de eso el cielo todavía tiene luz natural</td></tr>
+            <tr><td>Nubosidad</td><td>Octavos de cielo cubierto (0 a 8)</td><td>Las nubes encienden la contaminación y también tapan estrellas</td></tr>
+            <tr><td>Transparencia y objetos de prueba</td><td>Buena, regular o mala; si se ve M31 o la Vía Láctea</td><td>Distingue un cielo oscuro de un cielo turbio</td></tr>
+            <tr><td>Vía Láctea en el campo</td><td>Visible, no visible o dentro del campo del medidor</td><td>Puede subir la lectura hasta 0,4 mag: hay que anotarlo</td></tr>
+            <tr><td>Meteorología</td><td>Temperatura del aire, humedad y viento</td><td>Explica valores raros y el rocío en el lente</td></tr>
+            <tr><td>Resplandor</td><td>Si hay domos de luz y en qué dirección</td><td>Documenta la contaminación que llega desde fuera del punto</td></tr>
+            <tr><td>Personas</td><td>Quiénes midieron y quién validó</td><td>Trazabilidad del dato para el informe a la Municipalidad</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="campo-grupo" style="margin-top:1.2rem">
+        <legend>Reglas de la noche de medición</legend>
+        <ul style="margin:.4rem 0 0;padding-left:1.2rem;color:var(--tenue);font-size:.93rem">
+          <li><strong style="color:var(--crema)">Noche correcta:</strong> Sol al menos 18° bajo el horizonte (fin del
+            crepúsculo astronómico), Luna bajo el horizonte o con menos de 15 % de iluminación, cielo despejado y
+            buena transparencia. Si hay nubes o Luna, la medición se registra igual, pero queda «con reservas».</li>
+          <li><strong style="color:var(--crema)">Equilibrio térmico:</strong> el medidor debe estar 15 a 45 minutos
+            afuera antes de medir. Un equipo que viene de una sala o del auto da lecturas corridas.</li>
+          <li><strong style="color:var(--crema)">Estabilizar:</strong> se descartan las primeras lecturas y se registra
+            cuando dos seguidas difieren en centésimas.</li>
+          <li><strong style="color:var(--crema)">Serie completa:</strong> cuatro lecturas por orientación mirando al
+            cenit (16 en total). Cuatro lecturas se aceptan como protocolo simplificado, pero la serie completa es
+            la que se informa.</li>
+          <li><strong style="color:var(--crema)">Sensor limpio y libre:</strong> sin rocío, sin luces que lo iluminen
+            de costado y sin ramas o muros que le tapen el campo.</li>
+          <li><strong style="color:var(--crema)">Dispersión:</strong> una desviación estándar sobre 0,1 indica que la
+            noche no estaba estable; conviene repetir.</li>
+          <li><strong style="color:var(--crema)">Comparar solo lo comparable:</strong> mismo protocolo, mismos puntos
+            y noches sin Luna. El sitio marca cada registro como «comparable» o «con reservas».</li>
+        </ul>
+      </details>
+      <p class="aviso">El SQM-L mide en magnitudes por segundo de arco cuadrado (mag/arcsec²): más alto es más
+      oscuro. La conversión a escala Bortle que muestra el sitio es orientativa y sirve para comunicar, no para
+      informar el dato.</p>
+    </div>
+  </section>
+
+  <section class="seccion seccion--alt" id="registro">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <p class="kicker">Registro</p>
+        <h2>Nueva medición</h2>
+        <p>Complete la ficha en terreno o al volver de la campaña. El promedio, la dispersión y la clase Bortle se
+        calculan solos mientras escribe.</p>
+      </div>
+
+      <form class="formulario" id="form-medicion" autocomplete="off" onsubmit="return false">
+
+        <fieldset class="campo-grupo">
+          <legend>Cuándo y dónde</legend>
+          <div class="rejilla-campos">
+            <div class="campo"><label for="f-fecha">Fecha</label><input type="date" id="f-fecha" required></div>
+            <div class="campo"><label for="f-hora">Hora de inicio</label><input type="time" id="f-hora" required></div>
+            <div class="campo"><label for="f-hora-fin">Hora de término</label><input type="time" id="f-hora-fin"></div>
+            <div class="campo">
+              <label for="f-punto">Punto de medición</label>
+              <select id="f-punto">
+                <option>Internado de Pichasca</option>
+                <option>Poblado de Pichasca</option>
+                <option>Hurtado</option>
+                <option>Samo Alto</option>
+                <option>Serón</option>
+                <option>Las Breas</option>
+                <option>Huampulla</option>
+                <option value="otro">Otro punto</option>
+              </select>
+            </div>
+            <div class="campo" id="campo-lugar" hidden><label for="f-lugar">Nombre del punto</label><input type="text" id="f-lugar" placeholder="Sector, fundo, plaza…"></div>
+            <div class="campo"><label for="f-coords">Coordenadas (opcional)</label><input type="text" id="f-coords" placeholder="30°16′S 70°42′O"></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="campo-grupo">
+          <legend>Instrumento</legend>
+          <div class="rejilla-campos">
+            <div class="campo"><label for="f-instrumento">Modelo</label>
+              <select id="f-instrumento"><option>SQM-L</option><option>SQM (original)</option><option>Otro medidor</option></select></div>
+            <div class="campo"><label for="f-serie">Número de serie</label><input type="text" id="f-serie" placeholder="El equipo lo muestra al encender"></div>
+            <div class="campo"><label for="f-temp-equipo">Temperatura del equipo (°C)</label><input type="number" step="0.1" id="f-temp-equipo"></div>
+            <div class="campo"><label for="f-modo">Protocolo</label>
+              <select id="f-modo"><option>Completo (4 lecturas × 4 orientaciones)</option><option>Simplificado (4 lecturas)</option></select></div>
+            <div class="campo campo--ancho" style="flex-direction:row;align-items:center;gap:.6rem">
+              <input type="checkbox" id="f-equilibrio"><label for="f-equilibrio" style="text-transform:none;letter-spacing:0;color:var(--texto)">El equipo estuvo al menos 15 minutos a la temperatura exterior</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="campo-grupo">
+          <legend>Lecturas (mag/arcsec²)</legend>
+          <p class="pista" style="margin:0 0 .7rem">Apunte al cenit y registre cuatro lecturas por orientación. Con
+          cuatro lecturas en total se acepta como protocolo simplificado.</p>
+          <div class="lecturas" id="lecturas">
+            <fieldset><legend>N</legend><div class="fila">
+              <input class="lec" data-dir="N" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="N" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="N" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="N" type="number" step="0.01" inputmode="decimal" placeholder="—">
+            </div></fieldset>
+            <fieldset><legend>E</legend><div class="fila">
+              <input class="lec" data-dir="E" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="E" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="E" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="E" type="number" step="0.01" inputmode="decimal" placeholder="—">
+            </div></fieldset>
+            <fieldset><legend>S</legend><div class="fila">
+              <input class="lec" data-dir="S" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="S" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="S" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="S" type="number" step="0.01" inputmode="decimal" placeholder="—">
+            </div></fieldset>
+            <fieldset><legend>O</legend><div class="fila">
+              <input class="lec" data-dir="O" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="O" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="O" type="number" step="0.01" inputmode="decimal" placeholder="—">
+              <input class="lec" data-dir="O" type="number" step="0.01" inputmode="decimal" placeholder="—">
+            </div></fieldset>
+          </div>
+          <div class="resumen-form" style="margin-top:.9rem">
+            <div><b id="r-prom">—</b><span>Promedio</span></div>
+            <div><b id="r-sd">—</b><span>Desviación estándar</span></div>
+            <div><b id="r-n">0</b><span>Lecturas</span></div>
+            <div><b id="r-bortle">—</b><span>Bortle aprox.</span></div>
+            <div><b><span class="estado estado--ojo" id="r-estado">Faltan lecturas</span></b><span>Protocolo</span></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="campo-grupo">
+          <legend>Condiciones del cielo</legend>
+          <div class="rejilla-campos">
+            <div class="campo"><label for="f-luna">Luna iluminada (%)</label><input type="number" min="0" max="100" step="1" id="f-luna" placeholder="0"></div>
+            <div class="campo"><label for="f-luna-alt">Altura de la Luna (°)</label><input type="number" step="1" id="f-luna-alt" placeholder="bajo el horizonte = negativo"></div>
+            <div class="campo"><label for="f-nubosidad">Nubosidad (octavos)</label>
+              <select id="f-nubosidad"><option value="0">0 · despejado</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4 · medio cubierto</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8 · cubierto</option></select></div>
+            <div class="campo"><label for="f-transparencia">Transparencia</label>
+              <select id="f-transparencia"><option value="buena">Buena</option><option value="regular">Regular</option><option value="mala">Mala</option></select></div>
+            <div class="campo"><label for="f-vialactea">Vía Láctea</label>
+              <select id="f-vialactea"><option value="no">No visible</option><option value="visible">Visible</option><option value="campo">Dentro del campo del medidor</option></select></div>
+            <div class="campo"><label for="f-m31">Galaxia de Andrómeda (M31)</label>
+              <select id="f-m31"><option value="no">No visible</option><option value="dificil">A duras penas</option><option value="facil">Fácil a simple vista</option></select></div>
+            <div class="campo"><label for="f-resplandor">Resplandor en el horizonte</label>
+              <select id="f-resplandor"><option value="ninguno">Ninguno</option><option value="leve">Leve</option><option value="marcado">Marcado</option></select></div>
+            <div class="campo"><label for="f-resplandor-dir">Dirección del resplandor</label><input type="text" id="f-resplandor-dir" placeholder="Norte, hacia el pueblo…"></div>
+            <div class="campo campo--ancho" style="flex-direction:row;align-items:center;gap:.6rem">
+              <input type="checkbox" id="f-crepusculo"><label for="f-crepusculo" style="text-transform:none;letter-spacing:0;color:var(--texto)">El crepúsculo astronómico ya terminó (Sol más de 18° bajo el horizonte)</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="campo-grupo">
+          <legend>Meteorología y personas</legend>
+          <div class="rejilla-campos">
+            <div class="campo"><label for="f-temp-aire">Temperatura del aire (°C)</label><input type="number" step="0.1" id="f-temp-aire"></div>
+            <div class="campo"><label for="f-humedad">Humedad relativa (%)</label><input type="number" min="0" max="100" step="1" id="f-humedad"></div>
+            <div class="campo"><label for="f-viento">Viento</label>
+              <select id="f-viento"><option value="calma">Calma</option><option value="leve">Leve</option><option value="fuerte">Fuerte</option></select></div>
+            <div class="campo"><label for="f-observadores">Quiénes midieron</label><input type="text" id="f-observadores" placeholder="Nombres de los brigadistas"></div>
+            <div class="campo"><label for="f-validador">Quién validó</label><input type="text" id="f-validador" placeholder="Responsable o coordinador"></div>
+            <div class="campo campo--ancho"><label for="f-notas">Notas</label><textarea id="f-notas" placeholder="Luces cercanas, domos, incidencias, rocío…"></textarea></div>
+          </div>
+        </fieldset>
+
+        <div class="acciones-form">
+          <button type="button" class="boton" id="btn-guardar">Guardar medición</button>
+          <button type="button" class="boton boton--fantasma" id="btn-limpiar">Limpiar ficha</button>
+          <span class="aviso-form" id="msg-form" role="status" aria-live="polite"></span>
+        </div>
+        <p class="aviso" id="aviso-almacenamiento" hidden>Este navegador no permite guardar datos localmente.
+        Abra el sitio publicado para que las mediciones queden guardadas.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="seccion" id="resultados">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <p class="kicker">Resultados</p>
+        <h2>Indicadores de la brigada</h2>
+        <p>Se calculan con las mediciones guardadas en este navegador. Para compartir los datos entre equipos,
+        exporte el CSV o el respaldo JSON y cárguelo en el otro dispositivo.</p>
+      </div>
+
+      <div class="kpis">
+        <div><b id="kpi-total">0</b><span>Mediciones</span><small id="kpi-total-pie"></small></div>
+        <div><b id="kpi-puntos">0</b><span>Puntos medidos</span></div>
+        <div><b id="kpi-prom">—</b><span>Promedio mag/arcsec²</span><small>solo comparables</small></div>
+        <div><b id="kpi-mejor">—</b><span>Punto más oscuro</span><small id="kpi-mejor-pie"></small></div>
+        <div><b id="kpi-validas">—</b><span>Protocolo completo</span><small>sin Luna, cielos limpios</small></div>
+      </div>
+
+      <div class="graficos">
+        <div class="grafico">
+          <h3>Promedio por punto</h3>
+          <div id="graf-puntos"></div>
+          <p>Más largo y más claro, más oscuro el cielo. En gris, puntos medidos solo con reservas.</p>
+        </div>
+        <div class="grafico">
+          <h3>Evolución por campaña</h3>
+          <div id="graf-serie"></div>
+          <p>Promedio de las mediciones comparables de cada fecha. Lo que se compara año a año.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin:1.4rem 0">
+        <label for="filtro-punto" class="tenue" style="font-size:.85rem">Filtrar:</label>
+        <select id="filtro-punto" style="max-width:260px"><option value="">Todos los puntos</option></select>
+        <button type="button" class="boton boton--fantasma" id="btn-csv">Descargar CSV</button>
+        <button type="button" class="boton boton--fantasma" id="btn-respaldo">Respaldo JSON</button>
+        <label class="boton boton--fantasma" for="f-importar" style="cursor:pointer">Cargar respaldo<input type="file" id="f-importar" accept=".json" hidden></label>
+      </div>
+
+      <div class="tabla-marco">
+        <table class="tabla-mediciones">
+          <caption>Registro de mediciones. El estado «con reservas» indica que la noche no cumple el protocolo
+          (Luna, nubes o crepúsculo) y no debería usarse para comparar.</caption>
+          <thead><tr>
+            <th>Fecha</th><th>Punto</th><th>Promedio</th><th>D.E.</th><th>N</th><th>Luna</th>
+            <th>Nubes</th><th>Bortle</th><th>Estado</th><th></th>
+          </tr></thead>
+          <tbody id="cuerpo-tabla"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__interior">
+    <p>Brigada de Protección de los Cielos Oscuros de Río Hurtado · Mediciones SQM · Los datos se guardan en este navegador.</p>
+    <p><a href="../index.html">Volver al inicio</a></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../assets/mediciones.js"></script>
+</body>
+</html>
