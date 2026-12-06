@@ -306,6 +306,12 @@ input[type=checkbox]{width:auto;accent-color:var(--ambar)}
 .lecturas .fila{display:flex;gap:.4rem}
 .lecturas input{font-variant-numeric:tabular-nums;text-align:center;padding:.4rem .3rem}
 
+.campo-grupo summary{list-style:none;display:flex;align-items:center;gap:.5rem}
+.campo-grupo summary::-webkit-details-marker{display:none}
+.campo-grupo summary::before{content:'▸';color:var(--ambar);font-size:.9rem}
+.campo-grupo[open] summary::before{content:'▾'}
+.campo-grupo summary:hover{color:var(--crema)}
+
 .resumen-form{
   display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
   padding:.9rem 1.1rem;border:1px solid rgba(255,191,0,.35);border-radius:12px;
