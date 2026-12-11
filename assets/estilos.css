@@ -371,3 +371,80 @@ input[type=checkbox]{width:auto;accent-color:var(--ambar)}
   .datos div{background:#f4f4f4}
   .datos b{color:#8a5b00}
 }
+
+/* ------------------------------------------------ etiqueta de ubicación */
+.ubicacion{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  margin:0;
+  padding:.55rem clamp(1rem,4vw,1.5rem);
+  background:var(--noche-2);
+  border-bottom:1px solid var(--linea);
+  font-size:.78rem;
+  letter-spacing:.04em;
+  color:var(--tenue);
+  text-transform:none;
+}
+.ubicacion strong{color:var(--ambar);font-weight:600}
+.ubicacion__pin{
+  flex:0 0 auto;
+  width:.62rem;height:.62rem;
+  border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);
+  background:var(--ambar);
+  box-shadow:0 0 0 3px var(--ambar-suave);
+}
+
+/* ------------------------------------------------ calendario lunar */
+.titulo-pagina{font-size:clamp(2rem,4.6vw,3rem);margin-bottom:.4em}
+.entradilla{max-width:72ch;color:#cdd6ef}
+.leyenda{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 2.4rem}
+.luna-mes{margin:0 0 3rem}
+.luna-mes > h2{
+  display:flex;align-items:baseline;gap:.7rem;
+  font-size:1.35rem;margin:0 0 1.1rem;
+  padding-bottom:.5rem;border-bottom:1px solid var(--linea);
+}
+.luna-mes > h2 small{font-family:var(--sans);font-size:.72rem;color:var(--tenue);letter-spacing:.08em;text-transform:uppercase}
+.luna-rejilla{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
+  gap:1.1rem;
+}
+.luna{
+  margin:0;
+  background:var(--noche-2);
+  border:1px solid var(--linea);
+  border-radius:var(--radio);
+  overflow:hidden;
+  transition:border-color .18s ease,transform .18s ease;
+}
+.luna:hover{border-color:var(--linea-fuerte);transform:translateY(-2px)}
+.luna img{width:100%;height:auto;background:#000}
+.luna figcaption{display:flex;flex-direction:column;gap:.18rem;padding:.85rem .95rem 1rem}
+.luna__fecha{font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;color:var(--tenue)}
+.luna__pct{font-family:var(--serif);font-size:1.18rem;color:var(--ambar);font-weight:600}
+.luna__fase{font-size:.82rem;color:#cdd6ef}
+.luna figcaption .chip{margin-top:.45rem;align-self:flex-start}
+.luna__sinfoto{aspect-ratio:1;display:grid;place-items:center;background:#000;color:var(--tenue);font-size:.8rem}
+.chip--oscuro{background:rgba(135,206,235,.14);color:#bfe6f6;border-color:rgba(135,206,235,.32)}
+.lunas-nuevas{
+  columns:2;column-gap:2rem;
+  list-style:none;padding:0;margin:1.2rem 0 2rem;
+  font-size:.9rem;color:#cdd6ef;
+}
+.lunas-nuevas li{padding:.25rem 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+@media (max-width:560px){
+  .lunas-nuevas{columns:1}
+  .luna-rejilla{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+}
+
+/* ------------------------------------------------ fuentes */
+.fuentes{list-style:none;padding:0;margin:1rem 0 1.6rem;display:flex;flex-direction:column;gap:.85rem}
+.fuentes li{
+  font-size:.9rem;color:#cdd6ef;
+  padding-left:1.1rem;border-left:2px solid var(--ambar-suave);
+}
+.fuentes a{font-weight:600}
+.pie__fuente{font-size:.78rem;color:#8f98b4}
