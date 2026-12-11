@@ -448,3 +448,45 @@ input[type=checkbox]{width:auto;accent-color:var(--ambar)}
 }
 .fuentes a{font-weight:600}
 .pie__fuente{font-size:.78rem;color:#8f98b4}
+
+/* ------------------------------------------------ cielo observable */
+.metodo{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:1rem;margin:1.6rem 0 2rem;
+}
+.metodo .tarjeta h3{font-size:1rem;margin-bottom:.4rem}
+.metodo .tarjeta p{font-size:.88rem;color:#c8d1e8;margin:0}
+
+.cielo-mes{margin:0 0 2.6rem}
+.cielo-mes > h2{
+  display:flex;align-items:baseline;gap:.7rem;font-size:1.35rem;
+  margin:2rem 0 1rem;padding-bottom:.5rem;border-bottom:1px solid var(--linea);
+}
+.cielo-mes > h2 small{font-family:var(--sans);font-size:.72rem;color:var(--tenue);
+  letter-spacing:.08em;text-transform:uppercase}
+.cielo-rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.cielo-obj{
+  display:flex;flex-direction:column;
+  background:var(--noche-2);border:1px solid var(--linea);border-radius:var(--radio);
+  overflow:hidden;
+}
+.cielo-obj img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#000}
+.cielo-obj > div{padding:.9rem 1rem 1.1rem}
+.cielo-obj h3{font-size:1.05rem;margin:0 0 .3rem}
+.cielo-obj__alt{font-family:var(--serif);font-size:1.5rem;color:var(--ambar);margin:0}
+.cielo-obj__inst{font-size:.82rem;color:#c8d1e8;margin:.2rem 0 .4rem}
+.cielo-obj__credito{font-size:.68rem;color:#7f88a6;margin:0}
+
+.cielo-galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin-top:1.6rem}
+.cielo-card{
+  display:flex;flex-direction:column;background:var(--noche-2);
+  border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;
+}
+.cielo-card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#000}
+.cielo-card__cuerpo{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem}
+.cielo-card h3{font-size:1.1rem;margin:0}
+.cielo-card p{font-size:.86rem;color:#c8d1e8;margin:0}
+.cielo-ficha{display:flex;flex-direction:column;gap:.25rem;margin:.3rem 0 .2rem;font-size:.78rem}
+.cielo-ficha div{display:flex;justify-content:space-between;gap:.8rem;border-bottom:1px solid var(--linea);padding-bottom:.2rem}
+.cielo-ficha dt{color:var(--tenue)}
+.cielo-ficha dd{margin:0;color:#dfe4f5;text-align:right}
